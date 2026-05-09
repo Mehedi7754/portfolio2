@@ -18,18 +18,18 @@ body {
 }
 
 .navbar-brand {
-    color: #0f172a !important;
+    color: #0f172a;
     font-weight: bold;
 }
 
 .nav-link {
-    color: #0f172a !important;
+    color: #0f172a;
     margin-left: 12px;
     transition: 0.3s;
 }
 
 .nav-link:hover {
-    color: #0ea5e9 !important;
+    color: #0ea5e9;
 }
 
 /* ===== Hero ===== */
@@ -104,21 +104,14 @@ body {
     position: relative;
 }
 
-.section-title::after {
-    content: "";
-    width: 80px;
-    height: 3px;
-    background: #0ea5e9;
-    display: block;
-    margin: 10px auto;
-    border-radius: 5px;
+.underline {
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #0ea5e9;
+  margin: 10px auto;
 }
 
-/* ===== Sections ===== */
-
-.bg-dark-section {
-    background: #ffffff;
-}
 
 /* ===== Card ===== */
 
@@ -143,7 +136,7 @@ body {
 }
 
 .skill-box:hover {
-    transform: translateY(-5px);
+   margin-top: -5px;
     border-color: #0ea5e9;
 }
 
@@ -171,7 +164,7 @@ body {
 }
 
 .project-box:hover {
-    transform: translateY(-6px);
+   margin-top: -6px;
     border-color: #0ea5e9;
 }
 
